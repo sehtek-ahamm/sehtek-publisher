@@ -1,0 +1,51 @@
+{
+ "style": "Photorealistic high-end editorial food and lifestyle photography for a premium Instagram page, vertical 2:3 frame. Modern luxury home kitchen for an upper-middle-class family: large honed Calacatta marble island with soft grey veining, warm white-oak cabinetry, brushed brass tap and handles, tall windows with sheer linen curtains, soft diffused morning daylight, calm neutral palette (cream, warm white, oak, brass) with subtle dusty-pink accents (#D4A5A5) in linen and ceramics. Styled props: handmade ceramic bowls, ribbed glass, linen napkins, a small vase of fresh flowers. Shallow depth of field, clean composition, rich but natural colour grading, crisp detail, luxury lifestyle magazine look. No text, no logos, no watermarks, no brand labels. No faces; people only as elegant hands and wrists. Same white marble island, dusty-pink linen and the same small clear glass cups in every kitchen shot. Leave clear empty space at the top of the frame for on-screen text.",
+ "character": "",
+ "frames": [
+  {
+   "name": "00-hook",
+   "refs": [],
+   "prompt": "45-degree side close-up: two elegant hands gently cupping Levantine caraway pudding (karawya / meghli): a smooth, silky, warm cinnamon-brown pudding in a small clear glass cup, topped with a generous layer of white shredded coconut and scattered walnuts, almonds, pistachios and pine nuts, soft steam rising, a cosy knit sleeve, warm golden evening light, shallow depth of field. Comforting and inviting."
+  },
+  {
+   "name": "01-night",
+   "refs": [],
+   "prompt": "Side view of a dim cosy nursery at night lit only by a small warm lamp: a mother's hand resting gently on a sleeping newborn's back wrapped in a soft dusty-pink muslin blanket, seen from behind the shoulder, no faces visible. Tender, calm, quiet."
+  },
+  {
+   "name": "02-ingredients",
+   "refs": [],
+   "prompt": "Strictly top-down overhead flat-lay on the marble: a small bowl of rice flour, small bowls of ground caraway, ground cinnamon, ground anise and ground ginger, a glass jar of dark date syrup with a spoon, a jug of water and an empty stainless saucepan. No sugar. Neat and minimal."
+  },
+  {
+   "name": "03-whisk",
+   "refs": [],
+   "prompt": "Strictly top-down overhead into the stainless saucepan: water with rice flour and brown ground spices being whisked smooth by an elegant hand, swirls of cinnamon colour."
+  },
+  {
+   "name": "04-stir",
+   "refs": [],
+   "prompt": "Low side view at stove level: a wooden spoon stirring a thick, glossy, cinnamon-brown pudding in the stainless saucepan on a gas flame, steam rising, the mixture visibly thick and creamy."
+  },
+  {
+   "name": "05-syrup",
+   "refs": [],
+   "prompt": "45-degree side close-up: dark date syrup being drizzled from a spoon in a ribbon into the thick brown pudding in the saucepan."
+  },
+  {
+   "name": "06-pour",
+   "refs": [],
+   "prompt": "Side view: the warm brown pudding being poured from the saucepan into a row of small clear glass cups on the marble, smooth and silky."
+  },
+  {
+   "name": "07-topping",
+   "refs": [],
+   "prompt": "Strictly top-down overhead: four small glass cups of the brown caraway pudding being topped by an elegant hand with white shredded coconut, walnuts, almonds, pistachios and pine nuts, small bowls of the nuts around."
+  },
+  {
+   "name": "08-serve",
+   "refs": [],
+   "prompt": "Side view, cosy evening: Levantine caraway pudding (karawya / meghli): a smooth, silky, warm cinnamon-brown pudding in a small clear glass cup, topped with a generous layer of white shredded coconut and scattered walnuts, almonds, pistachios and pine nuts with a small spoon, on a wooden tray on a bed with a dusty-pink knit blanket, a warm lamp glowing behind, a baby's muslin cloth folded beside it. Calm and caring."
+  }
+ ]
+}
