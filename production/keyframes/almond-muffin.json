@@ -1,0 +1,46 @@
+{
+ "style": "Photorealistic high-end editorial food and lifestyle photography for a premium Instagram page, vertical 2:3 frame. Modern luxury home kitchen for an upper-middle-class family: large honed Calacatta marble island with soft grey veining, warm white-oak cabinetry, brushed brass tap and handles, tall windows with sheer linen curtains, soft diffused morning daylight, calm neutral palette (cream, warm white, oak, brass) with subtle dusty-pink accents (#D4A5A5) in linen and ceramics. Styled props: handmade ceramic bowls, ribbed glass, linen napkins, a small vase of fresh flowers. Shallow depth of field, clean composition, rich but natural colour grading, crisp detail, luxury lifestyle magazine look. No text, no logos, no watermarks, no brand labels. No faces; people only as elegant hands and wrists. Same white marble island, dusty-pink linen and the same white ceramic mixing bowl in every shot. Leave clear empty space at the top of the frame for on-screen text.",
+ "character": "",
+ "frames": [
+  {
+   "name": "00-hook",
+   "refs": [],
+   "prompt": "45-degree side macro close-up: elegant fingers breaking one of the golden almond-flour muffins studded with juicy blueberries and topped with chopped walnuts, in white paper muffin liners in half, soft moist tender crumb with bursting purple blueberries inside, light steam, more muffins blurred behind on a cooling rack. Irresistible."
+  },
+  {
+   "name": "01-ingredients",
+   "refs": [],
+   "prompt": "Strictly top-down overhead flat-lay on the marble: two brown eggs, a small bowl of thick Greek yogurt, a bowl of fine almond flour, a small bowl of fresh blueberries, a small bowl of chopped walnuts, a pinch bowl of cinnamon, a small bottle of vanilla, a pinch bowl of baking powder, and an empty white ceramic mixing bowl with a whisk. No sugar, no wheat flour."
+  },
+  {
+   "name": "02-whisk",
+   "refs": [],
+   "prompt": "45-degree side view: an elegant hand whisking eggs with thick Greek yogurt and a splash of vanilla in the white ceramic mixing bowl, creamy and smooth."
+  },
+  {
+   "name": "03-dry",
+   "refs": [],
+   "prompt": "Strictly top-down overhead into the white ceramic bowl: fine almond flour, baking powder and cinnamon being added on top of the creamy egg-yogurt mixture, a spatula ready."
+  },
+  {
+   "name": "04-berries",
+   "refs": [],
+   "prompt": "45-degree side close-up: a handful of fresh blueberries being dropped into the thick almond batter in the white bowl and gently folded in with a silicone spatula."
+  },
+  {
+   "name": "05-fill",
+   "refs": [],
+   "prompt": "Strictly top-down overhead: a muffin tray lined with white paper liners being filled with the blueberry almond batter by an elegant hand with a spoon, chopped walnuts being sprinkled on the filled ones."
+  },
+  {
+   "name": "06-oven",
+   "refs": [],
+   "prompt": "Eye-level view through a glowing oven door window: the muffin tray baking inside, muffins golden and domed, warm orange light."
+  },
+  {
+   "name": "07-ready",
+   "refs": [],
+   "prompt": "45-degree side view on the marble in soft afternoon light: a wire cooling rack with golden almond-flour muffins studded with juicy blueberries and topped with chopped walnuts, in white paper muffin liners, one muffin broken open showing blueberries, a cup of tea and a dusty-pink linen napkin beside it."
+  }
+ ]
+}
