@@ -1,0 +1,16 @@
+{
+ "style": "Warm, soft, photorealistic lifestyle photography, cosy and calm, soft pink and cream palette with dusty-rose accents, natural soft light, shallow depth of field, vertical 9:16 composition, high-end editorial quality. Leave clear empty space in the upper third for on-screen text.",
+ "character": "",
+ "frames": [
+  {
+   "name": "mom-phone-a",
+   "refs": [],
+   "prompt": "Over-the-shoulder view from behind of a young mother sitting on a cosy bed in the evening, cradling her sleeping newborn baby wrapped in a dusty-pink muslin blanket in one arm, and holding a smartphone in her other hand, the phone screen glowing with a soft pink app. Her face is not visible, only her shoulder, hair, arm and hands. Warm bedside lamp light, cream bedding."
+  },
+  {
+   "name": "mom-phone-b",
+   "refs": [],
+   "prompt": "Close-up of a mother's arms in a cream knit sweater: one arm gently holding a sleeping newborn baby swaddled in a dusty-pink blanket against her chest, the other hand holding a smartphone with a soft pink glowing screen. Faces not shown; framing from the baby's swaddle down to the phone. Soft window light, calm cosy bedroom."
+  }
+ ]
+}
