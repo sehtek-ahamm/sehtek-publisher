@@ -1,0 +1,51 @@
+{
+ "style": "Photorealistic high-end editorial food and lifestyle photography for a premium Instagram page, vertical 2:3 frame. Modern luxury home kitchen for an upper-middle-class family: large honed Calacatta marble island with soft grey veining, warm white-oak cabinetry, brushed brass tap and handles, tall windows with sheer linen curtains, soft diffused morning daylight, calm neutral palette (cream, warm white, oak, brass) with subtle dusty-pink accents (#D4A5A5) in linen and ceramics. Styled props: handmade ceramic bowls, ribbed glass, linen napkins, a small vase of fresh flowers. Shallow depth of field, clean composition, rich but natural colour grading, crisp detail, luxury lifestyle magazine look. No text, no logos, no watermarks, no brand labels. No faces; people only as elegant hands and wrists. Keep the same clear glass jar with a gold lid, the same white marble island and dusty-pink linen in every shot. Leave clear empty space at the top of the frame for on-screen text.",
+ "character": "",
+ "frames": [
+  {
+   "name": "00-hook",
+   "refs": [],
+   "prompt": "Low 30-degree side close-up: a gold spoon scooping a thick creamy spoonful out of thick creamy chocolate overnight oats in the clear glass jar, dark cocoa-brown and glossy like chocolate pudding, topped with fresh banana slices and chopped walnuts, the chocolate oats holding their shape on the spoon, soft morning window light, shallow depth of field. Mouth-watering."
+  },
+  {
+   "name": "01-night",
+   "refs": [],
+   "prompt": "Side view in a calm kitchen at night: the empty glass jar with gold lid on the marble island beside a small bowl of rolled oats, a small bowl of cocoa powder and a banana, a warm under-cabinet lamp glowing, dark window behind, cosy late-night mood."
+  },
+  {
+   "name": "02-ingredients",
+   "refs": [],
+   "prompt": "Strictly top-down overhead flat-lay on the marble: a small bowl of rolled oats, a glass of milk, a small bowl of thick white yogurt, a small bowl of dark cocoa powder, a small bowl of black chia seeds, a banana, a fork, and the empty clear glass jar with its gold lid. Neat and minimal. No sugar."
+  },
+  {
+   "name": "03-jar",
+   "refs": [],
+   "prompt": "Strictly top-down overhead looking into the open clear glass jar: layers of rolled oats, white yogurt, mashed banana, chia seeds and a dusting of cocoa powder, milk being poured in by an elegant hand."
+  },
+  {
+   "name": "04-shake",
+   "refs": [],
+   "prompt": "Side view: elegant hands holding the closed glass jar with gold lid and shaking it, the chocolate-brown oat mixture swirling inside, slight motion blur on the jar, marble island."
+  },
+  {
+   "name": "05-fridge",
+   "refs": [],
+   "prompt": "Eye-level close-up looking INTO an open bright modern refrigerator: the closed glass jar of chocolate oat mixture front and centre on a glass shelf, cool white fridge light, the fridge door edge visible at the side. Clearly inside a fridge."
+  },
+  {
+   "name": "06-open",
+   "refs": [],
+   "prompt": "Morning, 45-degree side view: an elegant hand lifting the gold lid off the glass jar revealing thick set glossy chocolate overnight oats, warm sunlight streaming through the window."
+  },
+  {
+   "name": "07-topping",
+   "refs": [],
+   "prompt": "Strictly top-down overhead: the open jar of chocolate overnight oats on the marble, an elegant hand placing banana slices and chopped walnuts on top, a cup of coffee beside it, warm morning sunlight with soft window shadows."
+  },
+  {
+   "name": "08-serve",
+   "refs": [],
+   "prompt": "45-degree side view breakfast on the marble island in bright morning light: thick creamy chocolate overnight oats in the clear glass jar, dark cocoa-brown and glossy like chocolate pudding, topped with fresh banana slices and chopped walnuts, a gold spoon resting in it, a cup of coffee and a dusty-pink linen napkin beside it."
+  }
+ ]
+}
