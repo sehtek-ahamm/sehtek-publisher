@@ -1,0 +1,51 @@
+{
+ "style": "Photorealistic high-end editorial food and lifestyle photography for a premium Instagram page, vertical 2:3 frame. Modern luxury home kitchen for an upper-middle-class family: large honed Calacatta marble island with soft grey veining, warm white-oak cabinetry, brushed brass tap and handles, tall windows with sheer linen curtains, soft diffused morning daylight, calm neutral palette (cream, warm white, oak, brass) with subtle dusty-pink accents (#D4A5A5) in linen and ceramics. Styled props: handmade ceramic bowls, ribbed glass, linen napkins, a small vase of fresh flowers. Shallow depth of field, clean composition, rich but natural colour grading, crisp detail, luxury lifestyle magazine look. No text, no logos, no watermarks, no brand labels. No faces; people only as elegant hands and wrists. Same white marble island, dusty-pink linen and the same glass storage jar with a wooden lid in every shot. Leave clear empty space at the top of the frame for on-screen text.",
+ "character": "",
+ "frames": [
+  {
+   "name": "00-hook",
+   "refs": [],
+   "prompt": "45-degree side close-up: a small pastel-pink ceramic baby bowl of smooth, creamy, warm beige homemade baby cereal porridge, swirled with a little mashed date, a soft baby silicone spoon resting in it with a creamy spoonful, gentle steam, a small wooden baby spoon and a folded muslin cloth beside it, soft warm light. Comforting and wholesome."
+  },
+  {
+   "name": "01-ingredients",
+   "refs": [],
+   "prompt": "Strictly top-down overhead flat-lay on the marble: small ceramic bowls of rolled oats, white rice, whole almonds, walnut halves, raw green pumpkin seeds and a few medjool dates, and an empty glass storage jar with a wooden lid. Neat, minimal, natural."
+  },
+  {
+   "name": "02-roast",
+   "refs": [],
+   "prompt": "45-degree side view: rolled oats being gently toasted golden in a dry stainless pan on a low gas flame, an elegant hand stirring with a wooden spatula, light toasty steam."
+  },
+  {
+   "name": "03-nuts",
+   "refs": [],
+   "prompt": "Strictly top-down overhead: a dry pan with almonds, walnut halves and green pumpkin seeds being lightly toasted, a wooden spatula, warm golden tones."
+  },
+  {
+   "name": "04-grind",
+   "refs": [],
+   "prompt": "45-degree side view: a glass spice grinder full of a fine pale beige powder of ground oats, rice and nuts, an elegant hand holding the lid."
+  },
+  {
+   "name": "05-sieve",
+   "refs": [],
+   "prompt": "Strictly top-down overhead: fine pale beige cereal powder being sifted through a small metal sieve into a bowl, a soft pile of silky powder below."
+  },
+  {
+   "name": "06-jar",
+   "refs": [],
+   "prompt": "45-degree side view: the glass storage jar with wooden lid filled with fine homemade baby cereal powder, a small wooden scoop beside it, on the marble with dusty-pink linen."
+  },
+  {
+   "name": "07-cook",
+   "refs": [],
+   "prompt": "45-degree side view: a small saucepan on a low flame with the cereal powder being stirred into warm milk, turning smooth and creamy, a small bowl of mashed soaked dates beside it."
+  },
+  {
+   "name": "08-serve",
+   "refs": [],
+   "prompt": "Strictly top-down overhead: a small pastel-pink ceramic baby bowl of smooth, creamy, warm beige homemade baby cereal porridge, swirled with a little mashed date, topped with a little swirl of date puree, on a muslin cloth with a baby spoon and a small wooden toy beside it."
+  }
+ ]
+}
