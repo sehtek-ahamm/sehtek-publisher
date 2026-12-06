@@ -1,0 +1,46 @@
+{
+ "style": "Photorealistic high-end editorial food and lifestyle photography for a premium Instagram page, vertical 2:3 frame. Modern luxury home kitchen for an upper-middle-class family: large honed Calacatta marble island with soft grey veining, warm white-oak cabinetry, brushed brass tap and handles, tall windows with sheer linen curtains, soft diffused morning daylight, calm neutral palette (cream, warm white, oak, brass) with subtle dusty-pink accents (#D4A5A5) in linen and ceramics. Styled props: handmade ceramic bowls, ribbed glass, linen napkins, a small vase of fresh flowers. Shallow depth of field, clean composition, rich but natural colour grading, crisp detail, luxury lifestyle magazine look. No text, no logos, no watermarks, no brand labels. No faces; people only as elegant hands and wrists. Same white marble island, dusty-pink linen and a glass blender in every shot. Leave clear empty space at the top of the frame for on-screen text.",
+ "character": "",
+ "frames": [
+  {
+   "name": "00-hook",
+   "refs": [],
+   "prompt": "Low 30-degree side macro close-up: elegant fingers holding one of the small round sweet potato energy balls, soft warm orange inside, rolled in white shredded coconut with a bite taken out, revealing a soft, moist, bright orange sweet-potato and oat filling flecked with cinnamon, more balls on a small ceramic plate behind, flakes of coconut. Irresistible."
+  },
+  {
+   "name": "01-ingredients",
+   "refs": [],
+   "prompt": "Strictly top-down overhead flat-lay on the marble: two roasted sweet potatoes with caramelised split skins on a small tray, a bowl of rolled oats, a bowl of pitted medjool dates, a small bowl of tahini, a pinch bowl of cinnamon, a bowl of shredded coconut, and an empty glass blender jar. Neat and minimal."
+  },
+  {
+   "name": "02-peel",
+   "refs": [],
+   "prompt": "45-degree side close-up: elegant hands peeling the caramelised skin off a roasted sweet potato, revealing bright orange soft flesh, light steam, on a wooden board on the marble."
+  },
+  {
+   "name": "03-blender",
+   "refs": [],
+   "prompt": "Strictly top-down overhead looking into the open glass blender jar filled with mashed orange sweet potato, rolled oats, dates, a spoon of tahini and a dusting of cinnamon."
+  },
+  {
+   "name": "04-dough",
+   "refs": [],
+   "prompt": "45-degree side close-up: the blended thick orange dough in the open blender jar, an elegant hand pinching a piece to show it holds together."
+  },
+  {
+   "name": "05-roll",
+   "refs": [],
+   "prompt": "Strictly top-down overhead: elegant hands rolling small orange balls in a shallow bowl of white shredded coconut, some balls already coated arranged on parchment beside it."
+  },
+  {
+   "name": "06-fridge",
+   "refs": [],
+   "prompt": "Eye-level close-up looking INTO an open bright modern refrigerator: a small glass container of the small round sweet potato energy balls, soft warm orange inside, rolled in white shredded coconut on a glass shelf, cool white fridge light, the fridge door edge visible. Clearly inside a fridge."
+  },
+  {
+   "name": "07-serve",
+   "refs": [],
+   "prompt": "45-degree side view on the marble in warm afternoon light: a small ceramic plate stacked with small round sweet potato energy balls, soft warm orange inside, rolled in white shredded coconut, one cut in half showing the bright orange centre, a cup of tea with cinnamon stick, a dusty-pink linen napkin, a roasted sweet potato in the background."
+  }
+ ]
+}
