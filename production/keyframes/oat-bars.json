@@ -1,0 +1,46 @@
+{
+ "style": "Photorealistic high-end editorial food and lifestyle photography for a premium Instagram page, vertical 2:3 frame. Modern luxury home kitchen for an upper-middle-class family: large honed Calacatta marble island with soft grey veining, warm white-oak cabinetry, brushed brass tap and handles, tall windows with sheer linen curtains, soft diffused morning daylight, calm neutral palette (cream, warm white, oak, brass) with subtle dusty-pink accents (#D4A5A5) in linen and ceramics. Styled props: handmade ceramic bowls, ribbed glass, linen napkins, a small vase of fresh flowers. Shallow depth of field, clean composition, rich but natural colour grading, crisp detail, luxury lifestyle magazine look. No text, no logos, no watermarks, no brand labels. No faces; people only as elegant hands and wrists. Same white marble island, dusty-pink linen and a glass blender in every kitchen shot. Leave clear empty space at the top of the frame for on-screen text.",
+ "character": "",
+ "frames": [
+  {
+   "name": "00-hook",
+   "refs": [],
+   "prompt": "45-degree side view on the marble kitchen island: a plate with a half-eaten sandwich gone cold and a full cup of coffee gone cold beside a baby bottle, a burp cloth and a baby monitor glowing, a sense of a meal abandoned mid-way. Gentle humour, warm light."
+  },
+  {
+   "name": "01-bars",
+   "refs": [],
+   "prompt": "Low 30-degree side close-up: a neat stack of no-bake oat and date energy bars cut into neat finger bars, golden-brown with visible oats, chopped walnuts and a drizzle of dark chocolate on top on parchment on the marble, one bar broken showing the chewy inside, crumbs of oats around. Mouth-watering."
+  },
+  {
+   "name": "02-ingredients",
+   "refs": [],
+   "prompt": "Strictly top-down overhead flat-lay on the marble: a bowl of rolled oats, a bowl of pitted medjool dates, a small bowl of tahini, a small bowl of chopped walnuts, a small bowl of ground flaxseed, a pinch bowl of cinnamon, and an empty glass blender jar. Neat and minimal."
+  },
+  {
+   "name": "03-blender",
+   "refs": [],
+   "prompt": "Strictly top-down overhead looking into the open glass blender jar: pitted dates with a generous spoonful of tahini, blended into a thick sticky caramel-brown paste."
+  },
+  {
+   "name": "04-mix",
+   "refs": [],
+   "prompt": "45-degree side close-up: rolled oats, chopped walnuts and flaxseed being added to the sticky date-tahini paste in a white mixing bowl, an elegant hand mixing with a spatula into a thick chunky mixture."
+  },
+  {
+   "name": "05-press",
+   "refs": [],
+   "prompt": "Strictly top-down overhead: elegant hands pressing the oat-date mixture firmly and evenly into a square baking tin lined with parchment, using the back of a spoon."
+  },
+  {
+   "name": "06-cut",
+   "refs": [],
+   "prompt": "45-degree side view: an elegant hand cutting the chilled pressed slab into neat finger bars with a large knife on a wooden board, a drizzle of dark chocolate on top, some bars already cut."
+  },
+  {
+   "name": "07-baby",
+   "refs": [],
+   "prompt": "Over-the-shoulder close-up in a cosy bedroom in soft daylight: a mother's arm cradling a sleeping newborn swaddled in a dusty-pink muslin blanket, her other hand holding one of the no-bake oat and date energy bars cut into neat finger bars, golden-brown with visible oats, chopped walnuts and a drizzle of dark chocolate on top with a bite taken out. No faces visible, only arms, hands, the baby's blanket and the bar."
+  }
+ ]
+}
