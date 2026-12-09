@@ -1,0 +1,46 @@
+{
+ "style": "Photorealistic high-end editorial food and lifestyle photography for a premium Instagram page, vertical 2:3 frame. Modern luxury home kitchen for an upper-middle-class family: large honed Calacatta marble island with soft grey veining, warm white-oak cabinetry, brushed brass tap and handles, tall windows with sheer linen curtains, natural light matching the time of day described in each frame, calm neutral palette (cream, warm white, oak, brass) with subtle dusty-pink accents (#D4A5A5) in linen and ceramics. Styled props: handmade ceramic bowls, ribbed glass, linen napkins, a small vase of fresh flowers. Shallow depth of field, clean composition, rich but natural colour grading, crisp detail, luxury lifestyle magazine look. No text, no logos, no watermarks, no brand labels. No faces; people only as elegant hands and wrists. Same white marble island, dusty-pink linen and a glass blender in every kitchen shot. Leave clear empty space at the top of the frame for on-screen text.",
+ "character": "",
+ "frames": [
+  {
+   "name": "00-hook",
+   "refs": [],
+   "prompt": "Eye-level view into an open modern fridge in the same luxury kitchen: neatly organised weekly meal prep, rows of matching glass containers and jars: chocolate overnight oats jars topped with banana slices and walnuts, a stack of oat-date bars, glass boxes of colourful quinoa salad, a small jar of date balls. Calm, satisfying, organised, soft cool fridge light mixed with warm kitchen light."
+  },
+  {
+   "name": "01-6am",
+   "refs": [],
+   "prompt": "Very early dawn, 6 am: dim soft blue-grey light from the window with one warm pendant lamp on. 30-degree side view on the marble island: a glass jar of chocolate overnight oats topped with banana slices and walnuts with a spoon in it, beside a baby bottle and a muslin cloth. Quiet sleepy morning mood."
+  },
+  {
+   "name": "02-10am",
+   "refs": [],
+   "prompt": "Bright mid-morning light. Side view: a mother seated at the marble island, one arm cradling a swaddled newborn against her chest (baby seen from behind, no faces, mother cropped at the shoulders), her other hand holding a no-bake oat and date bar with a bite taken. Cosy, tender, slightly humorous multitasking."
+  },
+  {
+   "name": "03-2pm",
+   "refs": [],
+   "prompt": "Strictly top-down overhead, bright midday light: a wide ceramic bowl of colourful quinoa salad with cucumber, cherry tomatoes, chickpeas, parsley, pomegranate seeds and lemon on the marble, a fork and linen napkin beside it."
+  },
+  {
+   "name": "04-2pm-rock",
+   "refs": [],
+   "prompt": "Midday light, 45-degree side view: a mother's hand holding a bowl of quinoa salad and eating with a fork while her other hand gently rocks a soft neutral baby bouncer on the floor beside the island (baby barely visible under a blanket, no faces). Gentle humour."
+  },
+  {
+   "name": "05-11pm",
+   "refs": [],
+   "prompt": "Late night 11 pm: dark kitchen lit only by warm under-cabinet lights, moody and cosy. 30-degree side view: a small plate with two date and coconut energy balls, a glass of warm milk, and a baby monitor glowing softly on the marble. One hand reaching for a date ball. Quiet, secret midnight snack feeling."
+  },
+  {
+   "name": "06-prep",
+   "refs": [],
+   "prompt": "Strictly top-down overhead, Sunday afternoon light: meal-prep in progress on the marble island, hands filling a row of glass containers with quinoa salad, jars of overnight oats being lidded, a tray of cut oat bars, a bowl of date balls. Productive and calm."
+  },
+  {
+   "name": "07-week",
+   "refs": [],
+   "prompt": "Strictly top-down overhead flat-lay: seven matching glass meal-prep containers arranged in a neat grid on the marble, each holding a different healthy home meal (overnight oats, lentil soup, quinoa salad, grilled chicken with vegetables, yogurt with berries, date balls, oat bars), dusty-pink linen napkin and a small vase of flowers. Organised weekly plan feeling."
+  }
+ ]
+}
