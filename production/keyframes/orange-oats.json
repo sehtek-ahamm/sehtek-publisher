@@ -1,0 +1,46 @@
+{
+ "style": "Photorealistic high-end editorial food and lifestyle photography for a premium Instagram page, vertical 2:3 frame. Modern luxury home kitchen for an upper-middle-class family: large honed Calacatta marble island with soft grey veining, warm white-oak cabinetry, brushed brass tap and handles, tall windows with sheer linen curtains, soft diffused morning daylight, calm neutral palette (cream, warm white, oak, brass) with subtle dusty-pink accents (#D4A5A5) in linen and ceramics. Styled props: handmade ceramic bowls, ribbed glass, linen napkins, a small vase of fresh flowers. Shallow depth of field, clean composition, rich but natural colour grading, crisp detail, luxury lifestyle magazine look. No text, no logos, no watermarks, no brand labels. No faces; people only as elegant hands and wrists. Same white marble island, dusty-pink linen and a glass blender in every kitchen shot. Leave clear empty space at the top of the frame for on-screen text.",
+ "character": "",
+ "frames": [
+  {
+   "name": "00-hook",
+   "refs": [],
+   "prompt": "45-degree side view, close: a wide ceramic bowl of a creamy pale-golden oatmeal porridge (cooked with egg, milk, grated almonds and orange) topped with a glossy swirl of warm mashed mixed-berry chia compote in deep pink-purple, scattered chopped almonds and walnuts, a thin fresh orange slice and a few whole blueberries and raspberries on top, a gold spoon dipping into it lifting a creamy bite. Steam rising. Beside it a halved orange and a small honey jar. Irresistible, cosy winter breakfast."
+  },
+  {
+   "name": "01-zest",
+   "refs": [],
+   "prompt": "Strictly top-down overhead: hands grating the zest of a whole fresh orange on a fine grater directly over a small saucepan, bright orange zest falling, a juicer with fresh orange juice beside it, oats, an egg and a bowl of grated almonds arranged around on the marble."
+  },
+  {
+   "name": "02-pan",
+   "refs": [],
+   "prompt": "Strictly top-down overhead: a saucepan on the stove containing rolled oats, a cracked egg whisked into milk, grated almonds and orange zest with orange juice, ingredients not yet fully mixed, a whisk resting on the rim."
+  },
+  {
+   "name": "03-stir",
+   "refs": [],
+   "prompt": "Side view, 30 degrees, low angle at the stove: a wooden spoon stirring thick creamy oat porridge in a saucepan, the porridge thick and velvety pulling from the spoon, gentle steam, warm light."
+  },
+  {
+   "name": "04-berries",
+   "refs": [],
+   "prompt": "Side view on the marble: a small glass bowl of mixed berries (blueberries, raspberries, sliced strawberries) with chia seeds sprinkled on top and a spoon of honey drizzling over them, next to a microwave door slightly open in the soft-focus background."
+  },
+  {
+   "name": "05-mash",
+   "refs": [],
+   "prompt": "Strictly top-down overhead: a fork mashing warm glossy berries with chia seeds and honey in a small bowl, juicy deep pink-purple compote, some berries still whole."
+  },
+  {
+   "name": "06-pour",
+   "refs": [],
+   "prompt": "Side view, close: spooning the warm pink-purple berry chia compote onto a bowl of a creamy pale-golden oatmeal porridge (cooked with egg, milk, grated almonds and orange) , the compote cascading down the creamy oats in a glossy ribbon. Dynamic, appetising."
+  },
+  {
+   "name": "07-nuts",
+   "refs": [],
+   "prompt": "Strictly top-down overhead: fingers sprinkling chopped almonds and walnuts over a bowl of a creamy pale-golden oatmeal porridge (cooked with egg, milk, grated almonds and orange) topped with berry compote, an orange slice on the side, linen napkin and spoon beside the bowl."
+  }
+ ]
+}
