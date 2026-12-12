@@ -1,0 +1,51 @@
+{
+ "style": "Photorealistic candid smartphone photo, shot on an iPhone, vertical 9:16, natural imperfect home look, NOT a studio or luxury kitchen. A real lived-in Middle Eastern family apartment kitchen: beige-white cabinets, light wood counter, a few everyday items around (a kettle, a dish towel, a baby bottle, a fruit bowl), slightly messy but clean. Warm late-afternoon window light and warm indoor lamp light, soft natural shadows, slight film grain, true-to-life colours, shallow depth of field like a phone portrait mode. Only hands and forearms of a woman may appear (no faces), simple home clothes, a plain ring. No text, no logos, no watermarks.",
+ "character": "",
+ "frames": [
+  {
+   "name": "00-hook",
+   "refs": [],
+   "prompt": "A young woman seen from behind and the side (face not visible, hair tied, cosy home clothes) sitting at a small kitchen table, resting her head on her hand, looking down at a nearly empty small plate with three cucumber slices; a bathroom scale on the floor by the chair. Moody, relatable, warm evening light."
+  },
+  {
+   "name": "01-scale",
+   "refs": [],
+   "prompt": "Close top-down phone shot of bare feet standing on a white bathroom scale on a tiled bathroom floor, the display blurred and unreadable, a fluffy bath mat beside it."
+  },
+  {
+   "name": "02-postpartum",
+   "refs": [],
+   "prompt": "Phone shot on a bed with crumpled white sheets: a tiny folded newborn onesie, a baby muslin, and a soft fabric measuring tape loosely coiled beside them, warm morning light. Postpartum feeling."
+  },
+  {
+   "name": "03-protein",
+   "refs": [],
+   "prompt": "Top-down phone shot on a wooden kitchen table: small bowls of boiled eggs, labneh drizzled with olive oil, grilled chicken strips, and cooked lentils, a plate of fresh vegetables, everyday home dishes."
+  },
+  {
+   "name": "04-plate",
+   "refs": [],
+   "prompt": "45-degree phone shot: a home dinner plate split visually: half a fresh colourful salad, a quarter grilled chicken breast, a quarter bulgur, a little olive oil, fork beside it on a kitchen table with a glass of water."
+  },
+  {
+   "name": "05-bread",
+   "refs": [],
+   "prompt": "Close shot on the counter: a hand choosing a slice of dark whole-wheat bread and a jar of rolled oats, while a white bread bag and croissants sit pushed to the side, slightly out of focus."
+  },
+  {
+   "name": "06-sugar",
+   "refs": [],
+   "prompt": "Close shot at the kitchen table: a hand gently pushing away a tall glass of orange juice and a plate of sweet pastries, reaching instead for a glass of water with lemon slices."
+  },
+  {
+   "name": "07-eat",
+   "refs": [],
+   "prompt": "Phone shot from the side: a woman's hands (no face) happily eating a full balanced lunch bowl of grilled chicken, salad, chickpeas and brown rice at a home table, a napkin and glass of water, satisfied cosy mood."
+  },
+  {
+   "name": "08-prep",
+   "refs": [],
+   "prompt": "Top-down phone shot of seven glass meal-prep containers on a kitchen counter, each with a different balanced home meal (eggs and veg, lentil soup, chicken and salad, fish and vegetables, yogurt with berries, bulgur salad, beans), a dish towel nearby."
+  }
+ ]
+}
