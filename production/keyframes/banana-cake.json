@@ -1,0 +1,56 @@
+{
+ "style": "Photorealistic candid smartphone photo, shot on an iPhone, vertical 9:16, natural imperfect home look, NOT a studio or luxury kitchen. A real lived-in Middle Eastern family apartment kitchen: beige-white cabinets, light wood counter, a few everyday items around (a kettle, a dish towel, a baby bottle, a fruit bowl), slightly messy but clean. Warm late-afternoon window light and warm indoor lamp light, soft natural shadows, slight film grain, true-to-life colours, shallow depth of field like a phone portrait mode. Only hands and forearms of a woman may appear (no faces), simple home clothes, a plain ring. No text, no logos, no watermarks.",
+ "character": "",
+ "frames": [
+  {
+   "name": "00-black",
+   "refs": [],
+   "prompt": "Close handheld phone shot of three very ripe bananas with black-spotted, almost fully black peels lying on the wooden counter next to a fruit bowl, one hand pointing at them. Everyday, relatable."
+  },
+  {
+   "name": "01-cake-hook",
+   "refs": [],
+   "prompt": "Close handheld shot: a homemade banana oat loaf cake with melted dark chocolate chips on top, sliced, one thick warm slice pulled away showing a moist soft crumb with gooey melted chocolate chips, a little steam, beside a small cup of black coffee on the kitchen counter. Mouth-watering."
+  },
+  {
+   "name": "02-peel",
+   "refs": [],
+   "prompt": "Top-down phone shot: hands peeling a black-spotted banana over an open blender jug on the counter, two peeled bananas already inside."
+  },
+  {
+   "name": "03-blender-add",
+   "refs": [],
+   "prompt": "Phone shot from slightly above: rolled oats being poured from a jar into a blender with bananas and two cracked eggs inside, a small jug of laban (thin yogurt drink) and a jar of honey beside it."
+  },
+  {
+   "name": "04-coffee-pour",
+   "refs": [],
+   "prompt": "Close side shot: a small glass of black coffee being poured into the blender jug over the banana mixture, a vanilla bottle next to it."
+  },
+  {
+   "name": "05-blend",
+   "refs": [],
+   "prompt": "Side shot of the blender on the counter with a smooth light-brown batter swirling inside, hand on the lid."
+  },
+  {
+   "name": "06-pour-pan",
+   "refs": [],
+   "prompt": "Close shot: thick light-brown banana oat batter being poured from the blender jug into a parchment-lined loaf tin on the counter."
+  },
+  {
+   "name": "07-chips",
+   "refs": [],
+   "prompt": "Top-down: fingers sprinkling dark chocolate chips over the batter in the loaf tin, a few chips scattered on the counter."
+  },
+  {
+   "name": "08-oven",
+   "refs": [],
+   "prompt": "Phone shot through the glass of a home oven door with the light on: the banana loaf rising and turning golden inside, warm glow."
+  },
+  {
+   "name": "09-slice-coffee",
+   "refs": [],
+   "prompt": "Cosy evening shot at a small kitchen table: a warm slice of a homemade banana oat loaf cake with melted dark chocolate chips on top on a plain plate next to a cup of black coffee, a hand wrapped around the mug, a baby muslin cloth folded nearby, warm lamp light. Calm 'me time' moment."
+  }
+ ]
+}
