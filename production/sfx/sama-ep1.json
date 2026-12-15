@@ -1,0 +1,7 @@
+{"effects": [
+ {"name": "baby-cry", "prompt": "newborn baby suddenly starts crying loudly in the next room, indoor home", "seconds": 3},
+ {"name": "microwave-ding", "prompt": "microwave oven beep ding when finished, kitchen", "seconds": 2},
+ {"name": "sip-ahh", "prompt": "gentle sip of hot coffee from a mug, cozy morning", "seconds": 2},
+ {"name": "cartoon-boing", "prompt": "short playful cartoon comedic boing sound effect", "seconds": 1.5},
+ {"name": "music-bed", "prompt": "light playful upbeat ukulele and soft claps background music loop for a funny family cartoon, no vocals", "seconds": 20}
+]}

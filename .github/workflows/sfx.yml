@@ -1,0 +1,35 @@
+name: Sound effects
+
+on:
+  workflow_dispatch:
+    inputs:
+      spec:
+        description: "Spec file, e.g. production/sfx/sama-ep1.json"
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  sfx:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r production/requirements.txt requests
+      - env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          SPEC: ${{ inputs.spec }}
+        run: |
+          OUT="review-sfx/$(basename "$SPEC" .json)"
+          python production/sfx.py "$SPEC" "$OUT"
+          git config user.name "sehtek-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B review-sfx
+          git add -f review-sfx
+          git commit -q -m "Sound effects: $OUT"
+          git push -f origin review-sfx
