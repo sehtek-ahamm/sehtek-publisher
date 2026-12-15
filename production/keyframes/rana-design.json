@@ -1,0 +1,20 @@
+{
+ "style": "",
+ "character": "",
+ "frames": [
+  {
+   "name": "rana-hijab",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Flat 2D digital illustration in a modern Instagram comic style, clean bold outlines, soft flat colours with gentle shading, rounded friendly shapes — EXACTLY the same art style as the reference image, but a DIFFERENT new character: Rana, Sama's best friend. Rana is an energetic, spontaneous, funny Arab woman in her early thirties, slightly taller and slimmer than Sama, big bright smile, lively expressive eyes, round tortoiseshell glasses, wearing a soft sage-green hijab neatly wrapped, a mustard-yellow oversized denim-style jacket over a long cream tunic, straight wide-leg light jeans, white sneakers, a small crossbody bag, holding her phone. Character design sheet on a plain warm cream (#FAF6F0) background: one large full-body front view in the centre, plus three small head-and-shoulders expressions along the bottom (excited, nervous, laughing). Modest, family-friendly. No text, no labels, no logos, no watermark. Original design."
+  },
+  {
+   "name": "rana-nohijab",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Flat 2D digital illustration in a modern Instagram comic style, clean bold outlines, soft flat colours with gentle shading, rounded friendly shapes — EXACTLY the same art style as the reference image, but a DIFFERENT new character: Rana, Sama's best friend. Rana is an energetic, spontaneous, funny Arab woman in her early thirties, slightly taller and slimmer than Sama, big bright smile, lively expressive eyes, round tortoiseshell glasses, no hijab, straight glossy black hair in a sleek short bob with a side fringe, wearing a mustard-yellow oversized denim-style jacket over a long cream tunic, straight wide-leg light jeans, white sneakers, a small crossbody bag, holding her phone. Character design sheet on a plain warm cream (#FAF6F0) background: one large full-body front view in the centre, plus three small head-and-shoulders expressions along the bottom (excited, nervous, laughing). Modest, family-friendly. No text, no labels, no logos, no watermark. Original design."
+  }
+ ]
+}
