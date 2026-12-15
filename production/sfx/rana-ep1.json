@@ -1,0 +1,7 @@
+{"effects": [
+ {"name": "rewind", "prompt": "fast VHS tape rewind sound effect with a short whoosh, comedic flashback transition", "seconds": 1.5},
+ {"name": "notif", "prompt": "smartphone message notification chime, clear and short", "seconds": 1},
+ {"name": "suspense", "prompt": "short comedic suspense sting, dun dun dun, cartoon drama", "seconds": 2.5},
+ {"name": "blender", "prompt": "kitchen blender running for a few seconds then stopping", "seconds": 2.5},
+ {"name": "music-bed", "prompt": "light curious playful background music with pizzicato strings and soft piano, gentle suspense, family sitcom, no vocals", "seconds": 22}
+]}
