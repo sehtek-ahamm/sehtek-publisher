@@ -1,0 +1,21 @@
+{
+ "style": "Photorealistic candid smartphone photo, shot on an iPhone, vertical 9:16, natural imperfect home look, NOT a studio or luxury kitchen. A real lived-in Middle Eastern family apartment kitchen: beige-white cabinets, light wood counter, a few everyday items around (a kettle, a dish towel, a baby bottle, a fruit bowl), slightly messy but clean. Warm late-afternoon window light and warm indoor lamp light, soft natural shadows, slight film grain, true-to-life colours, shallow depth of field like a phone portrait mode. Only hands and forearms of a woman may appear (no faces), simple home clothes, a plain ring. No text, no logos, no watermarks.",
+ "character": "",
+ "frames": [
+  {
+   "name": "00-before",
+   "refs": [],
+   "prompt": "A dreamy, aesthetic breakfast on a tidy small dining table by a sunny window: a golden croissant, soft scrambled eggs with avocado toast, a glass of fresh orange juice, a steaming latte with heart latte art, a small vase of fresh flowers and an open novel. Bright golden morning sunlight, calm and perfect, Pinterest vibe but shot on a phone."
+  },
+  {
+   "name": "01-after",
+   "refs": [],
+   "prompt": "The same small dining table, now chaotic: a mug of cold coffee with a skin on top, a slice of toast with one bite taken, a baby bottle, a folded diaper, a pack of baby wipes, a burp cloth, a pacifier and a crumpled muslin, scattered crumbs. Dim grey morning light, tired and funny mood, shot on a phone."
+  },
+  {
+   "name": "02-reheat",
+   "refs": [],
+   "prompt": "Close phone shot in a home kitchen: a woman's hand (no face) holding a coffee mug in front of an open microwave door, a baby muslin cloth draped over her shoulder, the mug's coffee looks cold. Slightly dim light, relatable funny moment."
+  }
+ ]
+}
