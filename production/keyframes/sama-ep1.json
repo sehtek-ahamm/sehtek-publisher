@@ -1,0 +1,48 @@
+{
+ "style": "Flat 2D digital illustration in a modern Instagram comic style, clean bold outlines, soft flat colours with gentle shading, rounded friendly shapes, vertical 9:16 full-frame scene with a simple cosy home background in warm cream, beige and dusty-pink tones. The main character is EXACTLY the woman in the reference image (Sama): same face, same messy high bun with claw clip, same dusty-pink oversized cardigan, cream t-shirt, grey joggers, fluffy slippers, same art style. Keep her design identical. Expressive cartoon acting. No text, no speech bubbles, no letters, no logos, no watermark.",
+ "character": "",
+ "frames": [
+  {
+   "name": "01-bliss",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Morning in a cosy small kitchen with soft sunlight: Sama stands holding a big mug of hot coffee with steam swirling up, eyes closed, blissful relaxed smile, shoulders dropped, a peaceful moment."
+  },
+  {
+   "name": "02-shock",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Same kitchen: Sama frozen in shock, eyes wide, mouth open, the coffee mug lifted halfway to her lips, small motion lines around her head, comedic panic, a baby monitor on the counter glowing."
+  },
+  {
+   "name": "03-rock",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "A cosy dim nursery with a crib and a soft night light: Sama sways while rocking a swaddled cartoon baby in her arms, she looks exhausted with half-closed eyes, a wall clock in the background."
+  },
+  {
+   "name": "04-cold",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Back in the kitchen: Sama staring in dramatic despair at her coffee mug on the counter, the coffee is cold with no steam, one hand on her forehead, exaggerated funny sad face."
+  },
+  {
+   "name": "05-microwave",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama in front of an open microwave, putting the mug inside, determined fierce face with a raised fist, a fridge behind her covered with many tally-mark sticky notes (marks only, no words), comedic."
+  },
+  {
+   "name": "06-tip",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama sitting relaxed at a small kitchen table, smiling warmly at the viewer, holding her steaming coffee mug, in front of her a small plate with two dates and a handful of almonds, cosy warm light, content and happy."
+  }
+ ]
+}
