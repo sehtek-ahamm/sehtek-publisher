@@ -1,0 +1,49 @@
+{
+ "style": "Flat 2D digital illustration in a modern Instagram comic style, clean bold outlines, soft flat colours with gentle shading, rounded friendly shapes, vertical 9:16 full-frame scene with a simple cosy home background in warm cream, beige and dusty-pink tones. The main character is EXACTLY the woman in the reference image (Sama): same face, same messy high bun with claw clip, same dusty-pink oversized cardigan, cream t-shirt, grey joggers, fluffy slippers, same art style. Keep her design identical. Expressive cartoon acting. No text, no speech bubbles, no letters, no logos, no watermark.",
+ "character": "",
+ "frames": [
+  {
+   "name": "01-shock",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Evening living room: Sama jumped up from the sofa holding her phone in front of her, extremely shocked face, eyes huge, mouth open, motion lines, a cushion falling, comedic dramatic moment."
+  },
+  {
+   "name": "02-relax",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Cosy evening living room with warm lamp light: Sama lying stretched out on the sofa with a blissful relieved smile, eyes closed, feet up, a baby monitor on the coffee table showing a sleeping baby, a quiet peaceful home."
+  },
+  {
+   "name": "03-phone",
+   "refs": [
+    "sama-ref",
+    "rana-ref"
+   ],
+   "prompt": "Close-up of Sama's hand (pink cardigan sleeve) holding a smartphone, the screen shows a chat with a voice-message bubble with a sound waveform and a small round profile avatar of the woman in the second reference image (Rana: black bob, round glasses). No readable text, no app logos."
+  },
+  {
+   "name": "04-calm",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama standing in the kitchen with eyes closed, one hand on her chest and the other making a calm 'zen' gesture, taking a deep breath, funny forced-calm face."
+  },
+  {
+   "name": "05-blender",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama at the kitchen counter pouring warm milk into a blender that already has two dates and a cinnamon stick, a jar of dates and cinnamon beside it, cosy evening light."
+  },
+  {
+   "name": "06-mug",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama sitting at the kitchen table holding a warm mug of creamy date milk with cinnamon on top, trying to look calm with a stiff smile but her eyes are wide and anxious, a cartoon thought cloud above her head filled only with question marks."
+  }
+ ]
+}
