@@ -1,0 +1,55 @@
+{
+ "style": "Flat 2D digital illustration in a modern Instagram comic style, clean bold outlines, soft flat colours with gentle shading, rounded friendly shapes, vertical 9:16 full-frame scene with a simple cosy home background in warm cream, beige and dusty-pink tones. The main character is EXACTLY the woman in the reference image (Sama): same face, same messy high bun with claw clip, same dusty-pink oversized cardigan, cream t-shirt, grey joggers, fluffy slippers, same art style. Keep her design identical. Expressive cartoon acting. No text, no speech bubbles, no letters, no logos, no watermark.",
+ "character": "",
+ "frames": [
+  {
+   "name": "01-chips",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama standing at an open kitchen cupboard holding a bag of potato chips, shaking her head 'no' with a determined funny face, one hand raised like stopping herself."
+  },
+  {
+   "name": "02-tray",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Top-down view of a baking tray on the counter: rolled oats, mixed nuts, pumpkin seeds and flax seeds, Sama's hands (pink cardigan sleeves) drizzling honey and sprinkling cinnamon over it."
+  },
+  {
+   "name": "03-oven",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama crouching in front of a glowing oven, peeking through the glass at the golden granola tray, excited face, warm light."
+  },
+  {
+   "name": "04-jar",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "A big glass jar full of crunchy golden homemade granola clusters on the kitchen counter, Sama behind it proudly showing it with both hands, sparkles around the jar, happy face."
+  },
+  {
+   "name": "05-hide",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama sneakily hiding the granola jar behind pots at the back of a high cupboard, looking over her shoulder with a secretive face, finger on her lips."
+  },
+  {
+   "name": "06-empty",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama holding the same jar now completely empty with only a few crumbs at the bottom, shocked dramatic face, mouth wide open, the cupboard open behind her, comedic."
+  },
+  {
+   "name": "07-double",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama laughing happily at the kitchen counter holding two big jars full of granola, one in each hand, a bowl of yogurt with granola and berries in front of her, cosy warm light."
+  }
+ ]
+}

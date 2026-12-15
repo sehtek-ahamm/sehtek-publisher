@@ -1,0 +1,29 @@
+{
+ "effects": [
+  {
+   "name": "crunch",
+   "prompt": "satisfying loud crunch of eating crunchy granola clusters, close up",
+   "seconds": 1.5
+  },
+  {
+   "name": "oven",
+   "prompt": "oven door opening with a soft creak and the oven timer ticking",
+   "seconds": 2
+  },
+  {
+   "name": "sneaky",
+   "prompt": "short comedic sneaky tiptoe pizzicato sound",
+   "seconds": 2
+  },
+  {
+   "name": "sad-trombone",
+   "prompt": "short cartoon sad trombone wah wah fail",
+   "seconds": 2
+  },
+  {
+   "name": "music-bed",
+   "prompt": "light playful upbeat ukulele and soft claps background music loop for a funny family cartoon, cooking vibe, no vocals",
+   "seconds": 22
+  }
+ ]
+}
