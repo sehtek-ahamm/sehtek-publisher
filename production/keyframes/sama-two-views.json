@@ -1,0 +1,41 @@
+{
+ "style": "Flat 2D digital illustration in a modern Instagram comic style, clean bold outlines, rounded friendly shapes, portrait 4:5 composition. The image is split vertically down the exact middle by a thin clean white line into two halves showing THE SAME scene and the same moment: the RIGHT half is drawn in cold, desaturated grey-blue tones with Sama looking stressed, sad or frustrated; the LEFT half is drawn in warm golden, peachy, sunny tones with Sama smiling softly, grateful and calm. The main character is EXACTLY the woman in the reference image (Sama): same face, messy high bun with claw clip, dusty-pink oversized cardigan, cream t-shirt, grey joggers. Keep the bottom 30% of each half fairly simple (floor/background) for text later. No text, no letters, no logos, no watermark.",
+ "character": "",
+ "frames": [
+  {
+   "name": "01-house",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "A messy living room with toys scattered everywhere, a toddler happily building blocks on the rug; Sama standing in the middle holding a basket of toys."
+  },
+  {
+   "name": "02-night",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "A dark bedroom at night with a crib; Sama sitting on the bed holding a crying-then-calm swaddled baby at 3 a.m., a clock on the wall."
+  },
+  {
+   "name": "03-coffee",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "A kitchen table with a forgotten cold mug of coffee; Sama sitting holding her little daughter in a hug on her lap next to the mug."
+  },
+  {
+   "name": "04-mirror",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama standing in front of a full-length mirror in her bedroom looking at her postpartum body in her cardigan and joggers, a baby bouncer in the corner."
+  },
+  {
+   "name": "05-rest",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "A cosy sofa corner with a blanket and a cup of tea; Sama sitting down for a moment of rest with a book while the baby sleeps in a bassinet nearby."
+  }
+ ]
+}
