@@ -1,0 +1,57 @@
+{
+ "style": "Flat 2D digital illustration in a modern Instagram comic style, clean bold outlines, soft flat colours with gentle shading, rounded friendly shapes, vertical 9:16 full-frame scene with a simple cosy home background in warm cream, beige and dusty-pink tones. The main character is EXACTLY the woman in the reference image (Sama): same face, same messy high bun with claw clip, same dusty-pink oversized cardigan, cream t-shirt, grey joggers, fluffy slippers, same art style. Keep her design identical. Expressive cartoon acting. No text, no speech bubbles, no letters, no logos, no watermark.",
+ "character": "",
+ "frames": [
+  {
+   "name": "01-imagine",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Living room: Sama sitting on the sofa hugging a cushion tightly, eyes wide and worried, three cartoon thought bubbles above her containing small simple icons: an airplane, a broken heart, a question mark. Comedic overthinking."
+  },
+  {
+   "name": "02-pace",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama pacing across the living room in her slippers biting her nails, motion lines behind her, a wall clock, morning light now coming through the window, she looks like she did not sleep."
+  },
+  {
+   "name": "03-fantasy",
+   "refs": [
+    "sama-ref",
+    "rana-ref"
+   ],
+   "prompt": "A funny cartoon daydream scene inside a big fluffy cloud frame: the woman from the second reference image (Rana: black bob, round glasses, mustard jacket) wearing a chef hat in front of a tiny restaurant, holding a fan of banknotes, with a very short pixie haircut, exaggerated comedic style; small Sama in the corner looking shocked."
+  },
+  {
+   "name": "04-stuff",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Top-down view on a wooden kitchen counter: Sama's hands (pink cardigan sleeves) slicing open soft dates with a small knife and stuffing them with whole almonds and walnut halves, a bowl of dates and bowls of nuts around."
+  },
+  {
+   "name": "05-dip",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Close view: Sama's fingers dipping a stuffed date halfway into a small bowl of glossy melted dark chocolate, a plate of chocolate-dipped dates beside it sprinkled with shredded coconut."
+  },
+  {
+   "name": "06-plate",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama standing proudly in the kitchen holding a pretty plate of chocolate-dipped stuffed dates sprinkled with coconut, big satisfied smile, sparkles, cosy warm light."
+  },
+  {
+   "name": "07-door",
+   "refs": [
+    "sama-ref",
+    "rana-ref"
+   ],
+   "prompt": "Sama opening the front door of her apartment, startled; in the doorway stands the woman from the second reference image (Rana: black bob, round glasses, mustard jacket, crossbody bag) with a small suitcase, looking nervous with a shy smile and one hand on her chest, about to say something. Dramatic cliffhanger framing."
+  }
+ ]
+}

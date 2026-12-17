@@ -1,0 +1,29 @@
+{
+ "effects": [
+  {
+   "name": "doorbell",
+   "prompt": "apartment doorbell ding dong, clear",
+   "seconds": 2
+  },
+  {
+   "name": "thinking",
+   "prompt": "comedic thinking ticking clock sound with quirky plucks, cartoon overthinking",
+   "seconds": 3
+  },
+  {
+   "name": "dream",
+   "prompt": "magical dreamy harp glissando sparkle, cartoon daydream transition",
+   "seconds": 2
+  },
+  {
+   "name": "heartbeat",
+   "prompt": "tense heartbeat thump with a soft suspense riser ending abruptly, dramatic cliffhanger",
+   "seconds": 3
+  },
+  {
+   "name": "music-bed",
+   "prompt": "light curious playful background music with pizzicato strings and soft piano, gentle suspense, family sitcom, no vocals",
+   "seconds": 22
+  }
+ ]
+}
