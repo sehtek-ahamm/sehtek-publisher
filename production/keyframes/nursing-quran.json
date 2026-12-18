@@ -1,0 +1,41 @@
+{
+ "style": "Flat 2D digital illustration in a modern Instagram comic style, clean bold outlines, soft flat colours with gentle shading, rounded friendly shapes, portrait composition with the character in the UPPER 60% of the frame and calm plain background in the lower part. The mother is EXACTLY the woman in the reference image (Sama): same face, messy high bun with claw clip, dusty-pink oversized cardigan, cream t-shirt. Very modest and tender: when feeding, the baby is under a soft muslin nursing cover, nothing exposed. Warm, peaceful, spiritual mood. No text, no letters, no logos, no watermark.",
+ "character": "",
+ "frames": [
+  {
+   "name": "01-nursing",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama sitting in a cosy rocking chair by a window in soft golden morning light, discreetly breastfeeding her baby under a light cream muslin nursing cover, looking down at the baby with a loving gentle smile, a small plant and a soft blanket nearby."
+  },
+  {
+   "name": "02-night",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Night scene: Sama sitting on the bed holding her swaddled baby close against her chest, tired eyes but a peaceful smile, a crescent moon and stars visible through the window, a small warm lamp glowing."
+  },
+  {
+   "name": "03-close",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama holding her swaddled baby close to her face, foreheads almost touching, eyes closed in deep love, a soft glowing light around them, delicate floral elements in the background."
+  },
+  {
+   "name": "04-ramadan",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Evening in a cosy living room decorated for Ramadan with a glowing lantern (fanous) and a crescent garland: Sama sitting comfortably holding her baby, a plate of dates and a glass of water beside her, calm and content."
+  },
+  {
+   "name": "05-hug",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama hugging her baby tenderly with eyes closed and a peaceful smile, small soft hearts floating around them, warm sunset light, a feeling of love and reassurance."
+  }
+ ]
+}
