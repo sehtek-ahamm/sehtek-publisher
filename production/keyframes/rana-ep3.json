@@ -1,0 +1,61 @@
+{
+ "style": "Flat 2D digital illustration in a modern Instagram comic style, clean bold outlines, soft flat colours with gentle shading, rounded friendly shapes, vertical 9:16 full-frame scene with a simple cosy home background in warm cream, beige and dusty-pink tones. The main character is EXACTLY the woman in the reference image (Sama): same face, same messy high bun with claw clip, same dusty-pink oversized cardigan, cream t-shirt, grey joggers, fluffy slippers, same art style. Keep her design identical. Expressive cartoon acting. No text, no speech bubbles, no letters, no logos, no watermark.",
+ "character": "",
+ "frames": [
+  {
+   "name": "01-shock",
+   "refs": [
+    "sama-ref",
+    "rana-ref"
+   ],
+   "prompt": "Sama's cosy living room: Sama (first reference) with both hands on her cheeks, eyes huge and mouth wide open in total shock, facing Rana (second reference: black bob, round glasses, mustard jacket) who stands awkwardly scratching her head with a guilty nervous smile. Comedic dramatic moment, motion lines."
+  },
+  {
+   "name": "02-reveal",
+   "refs": [
+    "sama-ref",
+    "rana-ref"
+   ],
+   "prompt": "Living room: Rana (second reference: black bob, round glasses, mustard jacket) holding up a small ultrasound photo with both hands, tears of joy and a nervous excited smile, Sama (first reference) in front of her frozen with surprise. Warm light, emotional moment. No text on the photo."
+  },
+  {
+   "name": "03-hug",
+   "refs": [
+    "sama-ref",
+    "rana-ref"
+   ],
+   "prompt": "Sama and Rana hugging tightly and jumping with joy in the living room, colourful confetti flying around them, both laughing with happy tears, the suitcase beside them."
+  },
+  {
+   "name": "04-nausea",
+   "refs": [
+    "sama-ref",
+    "rana-ref"
+   ],
+   "prompt": "Rana sitting on the sofa looking pale and slightly green, one hand on her stomach and the other pushing away a plate of food, comedic nauseous face, Sama sitting next to her looking worried and caring."
+  },
+  {
+   "name": "05-ginger",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Top-down view on the kitchen counter: Sama's hands (pink cardigan sleeves) grating fresh ginger root over a mug of warm water, a halved lemon being squeezed, a small jar of honey with a dipper, and a small plate of plain crackers."
+  },
+  {
+   "name": "06-better",
+   "refs": [
+    "sama-ref",
+    "rana-ref"
+   ],
+   "prompt": "Rana wrapped in a cosy blanket on the sofa sipping the warm ginger-lemon drink from a mug, a small plate of plain crackers on her lap, looking relieved and smiling softly, Sama beside her giving a thumbs up."
+  },
+  {
+   "name": "07-secret",
+   "refs": [
+    "sama-ref",
+    "rana-ref"
+   ],
+   "prompt": "Close dramatic shot: Rana leaning toward Sama and whispering with a hand beside her mouth, nervous guilty face, Sama's eyes wide open in shock, dramatic lighting, cliffhanger mood."
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "effects": [
+  {
+   "name": "party",
+   "prompt": "party popper confetti pop with short happy cheer and party horn",
+   "seconds": 2
+  },
+  {
+   "name": "gasp",
+   "prompt": "comedic dramatic gasp sound effect with a cartoon zoom whoosh",
+   "seconds": 1.5
+  },
+  {
+   "name": "grate",
+   "prompt": "grating fresh ginger on a metal grater then a spoon stirring in a mug",
+   "seconds": 2.5
+  },
+  {
+   "name": "music-bed",
+   "prompt": "light curious playful background music with pizzicato strings and soft piano, gentle suspense, family sitcom, no vocals",
+   "seconds": 22
+  }
+ ]
+}
