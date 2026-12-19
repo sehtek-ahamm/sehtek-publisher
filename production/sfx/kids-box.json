@@ -1,0 +1,9 @@
+{"effects": [
+ {"name": "music", "prompt": "cheerful gentle children's storytime background music, glockenspiel, ukulele and soft xylophone, playful and magical, no vocals", "seconds": 22},
+ {"name": "magic", "prompt": "magical sparkle chime whoosh when a gift box opens, fairy dust", "seconds": 2},
+ {"name": "boing", "prompt": "cute cartoon bunny hop boing boing boing", "seconds": 1.5},
+ {"name": "quack", "prompt": "cute little duck quack quack", "seconds": 1.5},
+ {"name": "crunch", "prompt": "biting a crisp fresh apple crunch", "seconds": 1},
+ {"name": "hooves", "prompt": "cartoon horse galloping hooves clip clop with a happy neigh", "seconds": 2},
+ {"name": "sparkle", "prompt": "big magical twinkling sparkles celebration with soft chimes and children's cheer", "seconds": 3}
+]}
