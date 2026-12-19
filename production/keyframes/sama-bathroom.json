@@ -1,0 +1,62 @@
+{
+ "style": "Flat 2D digital illustration in a modern Instagram comic style, clean bold outlines, soft flat colours with gentle shading, rounded friendly shapes, vertical 9:16 full-frame scene with a simple cosy home background in warm cream, beige and dusty-pink tones. The main character is EXACTLY the woman in the reference image (Sama): same face, same messy high bun with claw clip, same dusty-pink oversized cardigan, cream t-shirt, grey joggers, fluffy slippers, same art style. Keep her design identical. Expressive cartoon acting, tasteful and modest, nothing embarrassing shown. No text, no letters, no logos, no watermark.",
+ "character": "",
+ "frames": [
+  {
+   "name": "01-door",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama standing frozen in front of a closed bathroom door in her hallway, one hand on the door handle, eyes wide with comedic fear, a drop of sweat on her forehead, dramatic spotlight, funny tense moment."
+  },
+  {
+   "name": "02-water",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama in the kitchen drinking from a big glass of water, in front of her a bowl of oatmeal topped with figs and a small bowl of soaked prunes, cheerful."
+  },
+  {
+   "name": "03-stool",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "A clean, tidy bathroom corner shown tastefully: a small colourful children's step stool placed on the floor in front of a closed toilet, a plant and a folded towel, cosy and calm, no person."
+  },
+  {
+   "name": "04-breathe",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama standing with eyes closed, one hand on her chest, taking a slow calm deep breath, peaceful expression, soft glow around her."
+  },
+  {
+   "name": "05-peri",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "A bathroom shelf shown tastefully: a soft plastic squeeze water bottle, a stack of clean folded soft cloths, and a small plant, gentle pastel lighting."
+  },
+  {
+   "name": "06-csection",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama sitting on the sofa hugging a small cushion gently against her belly, then shown slightly turning to her side to get up slowly, careful and calm expression."
+  },
+  {
+   "name": "07-phone",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama sitting on the sofa talking on her phone with a reassured face, as if speaking to her doctor, a cup of tea beside her."
+  },
+  {
+   "name": "08-relief",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama standing in the living room smiling with relief, arms relaxed, sparkles around her, light and happy, a thumbs up."
+  }
+ ]
+}

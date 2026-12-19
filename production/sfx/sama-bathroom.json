@@ -1,0 +1,19 @@
+{
+ "effects": [
+  {
+   "name": "dun",
+   "prompt": "comedic dramatic sting dun dun dun, cartoon suspense",
+   "seconds": 2
+  },
+  {
+   "name": "sparkle",
+   "prompt": "soft magical relief sparkle chime",
+   "seconds": 1.5
+  },
+  {
+   "name": "music-bed",
+   "prompt": "light gentle reassuring playful background music with soft piano and pizzicato, warm, no vocals",
+   "seconds": 22
+  }
+ ]
+}
