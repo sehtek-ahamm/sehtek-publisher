@@ -1,5 +1,5 @@
 {
- "style": "Flat 2D digital illustration in a modern Instagram comic style, clean bold outlines, soft flat colours with gentle shading, rounded friendly shapes, portrait composition with the character in the UPPER 60% of the frame and calm plain background in the lower part. The mother is EXACTLY the woman in the reference image (Sama): same face, messy high bun with claw clip, dusty-pink oversized cardigan, cream t-shirt. Her two kids always look the same: a boy about 5 years old with curly dark-brown hair and a green t-shirt, and a girl about 3 years old with two little hair puffs and a mustard-yellow dress. Warm, calm, gently humorous everyday-motherhood mood. No text, no letters, no logos, no watermark.",
+ "style": "Flat 2D digital illustration in a modern Instagram comic style, clean bold outlines, soft flat colours with gentle shading, rounded friendly shapes, portrait composition with the character in the UPPER 60% of the frame and calm plain background in the lower part. The mother is EXACTLY the woman in the reference image (Sama): same face, messy high bun with claw clip, dusty-pink oversized cardigan, cream t-shirt. Her two kids are BOTH BOYS and always look the same: an older boy about 3 years old with curly dark-brown hair and a green t-shirt, and a toddler boy about 18 months old with short wavy dark hair, chubby cheeks and a light-blue t-shirt with small shorts. No girls. Warm, calm, gently humorous everyday-motherhood mood. No text, no letters, no logos, no watermark.",
  "character": "",
  "frames": [
   {
@@ -7,42 +7,42 @@
    "refs": [
     "sama-ref"
    ],
-   "prompt": "Sama sitting relaxed on a cosy sofa holding a mug of coffee with a calm confident smile, while her two kids play happily with blocks on the rug behind her, soft afternoon light."
+   "prompt": "Sama sitting relaxed on a cosy sofa holding a mug of coffee with a calm confident smile, while her two little boys play happily with blocks on the rug behind her, soft afternoon light."
   },
   {
    "name": "02-basket",
    "refs": [
     "sama-ref"
    ],
-   "prompt": "In a living room, Sama stands beside a big woven toy basket pointing at it with a playful smile, while her two kids carry toys, a plastic cup and a small shoe and drop them into the basket themselves."
+   "prompt": "Sama stands beside a big woven toy basket placed in the UPPER-MIDDLE of the picture, pointing at it with a playful smile, while her two little boys carry toys, a plastic cup and a small shoe and drop them into the basket themselves. The basket must be clearly visible, not at the bottom edge."
   },
   {
    "name": "03-boredom",
    "refs": [
     "sama-ref"
    ],
-   "prompt": "Sama sitting calmly at the side with a mug of coffee watching with a soft smile, while her two kids build a fort out of cardboard boxes and a blanket together, busy and creative."
+   "prompt": "Sama sitting calmly at the side with a mug of coffee watching with a soft smile, while her two little boys build a fort out of cardboard boxes and a blanket together, busy and creative."
   },
   {
    "name": "04-plate",
    "refs": [
     "sama-ref"
    ],
-   "prompt": "Sama sitting at a kitchen table enjoying her own full colourful plate of food (salad, grilled chicken, bread) with a fork, happy and relaxed, while the kids' messy small plates are pushed aside."
+   "prompt": "Sama sitting at a kitchen table enjoying her own full colourful plate of food (salad, grilled chicken, bread) with a fork, happy and relaxed, while the boys' messy small plates are pushed aside."
   },
   {
    "name": "05-metime",
    "refs": [
     "sama-ref"
    ],
-   "prompt": "Sama on a sunny balcony with plants, eyes closed, holding a mug of coffee and a book, peaceful smile, a moment of quiet just for herself."
+   "prompt": "Sama on a sunny balcony with plants, eyes closed, holding a mug of coffee and a book, peaceful smile, a moment of quiet just for herself. She is alone, no children in this picture."
   },
   {
    "name": "06-hug",
    "refs": [
     "sama-ref"
    ],
-   "prompt": "Sama kneeling and hugging her two kids warmly, all three smiling with eyes closed, small soft hearts floating around them, warm golden light."
+   "prompt": "Sama kneeling and hugging her two little boys warmly, all three smiling with eyes closed, small soft hearts floating around them, warm golden light."
   }
  ]
 }
