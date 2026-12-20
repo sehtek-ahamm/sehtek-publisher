@@ -1,0 +1,62 @@
+{
+ "style": "Flat 2D digital illustration in a modern Instagram comic style, clean bold outlines, soft flat colours with gentle shading, rounded friendly shapes, vertical 9:16 portrait composition, cosy warm kitchen. The mother is EXACTLY the woman in the reference image (Sama): same face, messy high bun with claw clip, dusty-pink oversized cardigan, cream t-shirt. Her two kids are BOTH BOYS and always look the same: an older boy about 3 years old with curly dark-brown hair and a green t-shirt, and a toddler boy about 18 months old with short wavy dark hair, chubby cheeks and a light-blue t-shirt with small shorts. No girls. Warm, cheerful, appetizing breakfast mood. Food looks delicious and well cooked. No text, no letters, no logos, no watermark.",
+ "character": "",
+ "frames": [
+  {
+   "name": "01-hero",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Close view of a golden crispy tortilla breakfast pizza on a wooden board, cut into triangles, topped with fully cooked egg, spinach, cherry tomatoes and melted mozzarella, one slice being lifted with a long stretchy cheese pull, Sama smiling behind it and her two little boys peeking over the counter with big hungry eyes."
+  },
+  {
+   "name": "02-pan",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama at the stove placing a round flour tortilla into a non-stick frying pan, the older boy standing on a small step stool beside her watching curiously, the toddler hugging her leg."
+  },
+  {
+   "name": "03-egg",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Close view: Sama's hand cracking an egg onto the tortilla in the pan, then spreading it over the whole tortilla with a spatula, the older boy pointing excitedly."
+  },
+  {
+   "name": "04-toppings",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama sprinkling chopped spinach, cherry tomato pieces, shredded mozzarella and a pinch of dried thyme (zaatar) on the tortilla in the pan, the older boy helping by adding cheese with his little hand, the toddler on her hip laughing."
+  },
+  {
+   "name": "05-lid",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "The frying pan covered with a glass lid, steam inside, cheese melting; Sama leaning on the counter with a coffee mug while both boys stare at the pan impatiently, a small kitchen timer next to it."
+  },
+  {
+   "name": "06-cut",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama cutting the finished tortilla pizza into triangles on a board with a pizza cutter, the egg fully set and the cheese melted and bubbly, both boys clapping."
+  },
+  {
+   "name": "07-eat",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama and her two little boys sitting at the breakfast table happily eating pizza triangles, the toddler with cheese on his cheek, everyone laughing, morning sunlight."
+  },
+  {
+   "name": "08-save",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama giving a thumbs up and a wink holding a pizza slice, her two boys beside her each holding a slice, a cosy kitchen behind."
+  }
+ ]
+}

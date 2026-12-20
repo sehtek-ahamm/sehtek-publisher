@@ -1,0 +1,24 @@
+{
+ "effects": [
+  {
+   "name": "sizzle",
+   "prompt": "tortilla sizzling gently in a frying pan, kitchen",
+   "seconds": 3
+  },
+  {
+   "name": "pop",
+   "prompt": "cute cartoon pop bubble sound",
+   "seconds": 1
+  },
+  {
+   "name": "ding",
+   "prompt": "kitchen timer ding, bright",
+   "seconds": 1.5
+  },
+  {
+   "name": "music-bed",
+   "prompt": "happy bouncy breakfast background music, ukulele and light percussion, warm, no vocals",
+   "seconds": 22
+  }
+ ]
+}
