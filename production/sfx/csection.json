@@ -1,0 +1,24 @@
+{
+ "effects": [
+  {
+   "name": "heartbeat",
+   "prompt": "soft slow heartbeat thump, cinematic, gentle",
+   "seconds": 2
+  },
+  {
+   "name": "pop",
+   "prompt": "cute cartoon pop bubble sound",
+   "seconds": 1
+  },
+  {
+   "name": "sparkle",
+   "prompt": "soft magical warm sparkle chime",
+   "seconds": 1.5
+  },
+  {
+   "name": "music-bed",
+   "prompt": "tender hopeful background music, soft piano and warm strings, gentle, no vocals",
+   "seconds": 22
+  }
+ ]
+}

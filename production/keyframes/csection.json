@@ -1,0 +1,83 @@
+{
+ "style": "Flat 2D digital illustration in a modern Instagram comic style, clean bold outlines, soft flat colours with gentle shading, rounded friendly shapes, vertical 9:16 full-frame scene with soft warm cream, beige and dusty-pink tones. The main character is EXACTLY the woman in the reference image (Sama): same face, same messy high bun with claw clip, same dusty-pink oversized cardigan, cream t-shirt, grey joggers, fluffy slippers (in hospital scenes she wears a modest long cream hospital gown with her pink cardigan over it), same art style. Keep her design identical. Expressive cartoon acting, tasteful and modest, nothing embarrassing shown. No text, no letters, no logos, no watermark. She has just had a caesarean birth: the incision is NEVER shown, belly always covered. Gentle, tender, reassuring mood.",
+ "character": "",
+ "frames": [
+  {
+   "name": "01-hook",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Hospital room in soft morning light: Sama lying in a hospital bed, one hand on her covered lower belly, tired surprised face looking at her own body, her swaddled newborn sleeping in a clear hospital bassinet beside the bed."
+  },
+  {
+   "name": "02-roll",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Hospital bed: Sama carefully rolling onto her side, knees bent together, one hand pushing on the mattress, calm focused expression, motion lines showing the gentle roll."
+  },
+  {
+   "name": "03-sit",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama sitting on the edge of the hospital bed, feet on the floor in fluffy slippers, hands resting on the mattress, eyes closed taking a slow deep breath, a soft breath swirl near her mouth."
+  },
+  {
+   "name": "04-stand",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama slowly standing up beside the hospital bed, a kind nurse in light-blue scrubs holding her arm gently, Sama smiling bravely."
+  },
+  {
+   "name": "05-pillow",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama hugging a soft white pillow firmly against her covered belly like a hug, gentle smile, small hearts around the pillow, hospital room."
+  },
+  {
+   "name": "06-laugh",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama laughing while pressing the pillow against her belly, sitting in a hospital armchair, a funny moment, bright light."
+  },
+  {
+   "name": "07-car",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Inside a car, Sama in the passenger seat with a small soft pillow placed between her belly and the seatbelt, looking relieved and smiling, the baby car seat visible behind."
+  },
+  {
+   "name": "08-walk",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama walking slowly down a bright hospital corridor in fluffy slippers, one hand on a wall rail, small careful steps, determined proud smile."
+  },
+  {
+   "name": "09-warm",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama sitting in the hospital armchair holding a warm mug of herbal tea with steam rising, a can of fizzy soda and a drinking straw on the side table crossed out with a small red X shape made of two red ribbons."
+  },
+  {
+   "name": "10-gum",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama at home packing a maternity hospital bag on a bed: baby clothes, a muslin, slippers and a small pack of chewing gum held up in her hand with a wink."
+  },
+  {
+   "name": "11-end",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama standing by a sunny hospital window holding her swaddled newborn close, peaceful loving smile, warm golden light, a feeling of strength and healing."
+  }
+ ]
+}
