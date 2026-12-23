@@ -1,0 +1,83 @@
+{
+ "style": "Flat 2D digital illustration in a modern Instagram comic style, clean bold outlines, soft flat colours with gentle shading, rounded friendly shapes, vertical 9:16 full-frame scene with soft warm cream, beige and dusty-pink tones. The main character is EXACTLY the woman in the reference image (Sama): same face, same messy high bun with claw clip, same dusty-pink oversized cardigan, cream t-shirt, grey joggers, fluffy slippers (in bathroom scenes she wears a long modest dusty-pink bathrobe tied closed, covering her from neck to ankles), same art style. Keep her design identical. Expressive cartoon acting, tasteful and modest, nothing embarrassing shown. No text, no letters, no logos, no watermark. She has just had a caesarean birth: the incision is NEVER shown, belly always covered. Bathroom scenes are fully modest: she is always in the closed long bathrobe or fully dressed, never undressed, no skin below the neck except hands and feet. Gentle, tender, reassuring mood with a touch of humour.",
+ "character": "",
+ "frames": [
+  {
+   "name": "01-hook",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Clean bright home bathroom: Sama in her long closed pink bathrobe standing in front of the shower holding a folded towel against her chest, nervous wide eyes, a bead of sweat, soft dramatic light."
+  },
+  {
+   "name": "02-mistake",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama in her long closed bathrobe gasping with one hand over her mouth, eyes wide, comic surprised expression, a big cartoon exclamation burst shape behind her (no letters)."
+  },
+  {
+   "name": "03-helper",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama in her closed bathrobe at the bathroom doorway while a kind older woman (her mother, wearing a cardigan and a loose headscarf) stands right next to her holding her arm supportively, both smiling."
+  },
+  {
+   "name": "04-chair",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Inside a walk-in shower: Sama's hands placing a white plastic shower stool, a folded towel on a hook, clean tiles, cosy and safe feeling."
+  },
+  {
+   "name": "05-water",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Close view: a shower head with a gentle stream of lukewarm water, Sama's hand testing the water temperature with her palm, a small thermometer-style warm glow, steam light."
+  },
+  {
+   "name": "06-noscrub",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama in her closed bathrobe playfully wagging her finger 'no' at a rough loofah sponge and a scrub brush floating beside her crossed out with two red ribbons."
+  },
+  {
+   "name": "07-towel",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Close view: Sama's hands holding a soft clean white folded towel and gently patting with it, motion lines showing a soft pat, fluffy texture, clean and calm (no body shown)."
+  },
+  {
+   "name": "08-nocream",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama in her closed bathrobe kindly shaking her head at a tube of cream and a jar of powder on a bathroom shelf crossed out with two red ribbons, a small doctor's prescription box next to it allowed with a green tick shape."
+  },
+  {
+   "name": "09-clothes",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama fully dressed in loose comfy clothes (wide soft trousers, cream t-shirt, her pink cardigan) sitting relaxed on her bed with a relieved smile, soft bedroom light."
+  },
+  {
+   "name": "10-doctor",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama sitting on the bed talking on her phone attentively, a small friendly doctor avatar bubble beside the phone, caring serious expression."
+  },
+  {
+   "name": "11-end",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama in her pink cardigan smiling warmly at the viewer hugging a soft pillow, little sparkles and a small 'to be continued' feeling, cosy bedroom."
+  }
+ ]
+}

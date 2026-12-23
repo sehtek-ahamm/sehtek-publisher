@@ -1,0 +1,29 @@
+{
+ "effects": [
+  {
+   "name": "alert",
+   "prompt": "short cartoon warning alert beep, two tones",
+   "seconds": 1.2
+  },
+  {
+   "name": "pop",
+   "prompt": "cute cartoon pop bubble sound",
+   "seconds": 1
+  },
+  {
+   "name": "water",
+   "prompt": "gentle shower water running, soft",
+   "seconds": 3
+  },
+  {
+   "name": "sparkle",
+   "prompt": "soft magical warm sparkle chime",
+   "seconds": 1.5
+  },
+  {
+   "name": "music-bed",
+   "prompt": "tender hopeful background music, soft piano and warm strings, gentle, no vocals",
+   "seconds": 22
+  }
+ ]
+}
