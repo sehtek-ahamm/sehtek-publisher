@@ -1,0 +1,24 @@
+{
+ "effects": [
+  {
+   "name": "pop",
+   "prompt": "cute cartoon pop bubble sound",
+   "seconds": 1
+  },
+  {
+   "name": "baby",
+   "prompt": "newborn baby small soft fussy cry, short, gentle",
+   "seconds": 1.5
+  },
+  {
+   "name": "sparkle",
+   "prompt": "soft magical warm sparkle chime, heroic little fanfare",
+   "seconds": 2
+  },
+  {
+   "name": "music-bed",
+   "prompt": "tender hopeful background music, soft piano and warm strings, gentle, no vocals",
+   "seconds": 22
+  }
+ ]
+}

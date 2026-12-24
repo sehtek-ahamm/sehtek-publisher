@@ -1,0 +1,55 @@
+{
+ "style": "Flat 2D digital illustration in a modern Instagram comic style, clean bold outlines, soft flat colours with gentle shading, rounded friendly shapes, portrait composition with the character in the UPPER 60% of the frame and calm plain background in the lower part. The mother is EXACTLY the woman in the reference image (Sama): same face, messy high bun with claw clip, dusty-pink oversized cardigan, cream t-shirt. Very modest and tender: when feeding, the baby is under a soft muslin nursing cover, nothing exposed. Warm, peaceful, spiritual mood. No text, no letters, no logos, no watermark. She has just had a caesarean birth: the incision is never shown, her belly is always covered. Whenever the baby feeds, the baby and her chest are fully under a soft dusty-pink muslin nursing cover draped over her shoulder; nothing is exposed.",
+ "character": "",
+ "frames": [
+  {
+   "name": "01-hook",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Hospital room, soft light: Sama sitting up in a hospital bed holding her swaddled newborn, wincing a little with one hand near her covered lower belly, worried tired face."
+  },
+  {
+   "name": "02-football",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Football (rugby) hold breastfeeding position: Sama sitting in the hospital bed with a pillow at her side, the swaddled baby tucked under her arm along her side with its legs pointing back toward the headboard, away from her belly, a dusty-pink muslin nursing cover over her shoulder covering the baby's head and her chest, Sama smiling relieved."
+  },
+  {
+   "name": "03-football-side",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Side view of the same football hold: the baby lying on a pillow along Sama's side under her arm, small feet toward her back, nursing cover draped, a small soft glow shows the belly area is free and protected, calm mood."
+  },
+  {
+   "name": "04-sidelying",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Side-lying breastfeeding position on a bed: Sama lying on her side facing her swaddled baby who lies on its side facing her, a pillow behind Sama's back, a dusty-pink muslin cover draped over them, cosy blanket, peaceful sleepy smiles."
+  },
+  {
+   "name": "05-lap-pillow",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama sitting in an armchair with a thick soft pillow on her lap over her belly, the swaddled baby lying on the pillow kicking its little feet playfully into the pillow, Sama laughing relieved, nursing cover over her shoulder."
+  },
+  {
+   "name": "06-milk",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Night, soft lamp: Sama gently holding her baby close under the nursing cover, patient tender face, a small wall clock and tiny floating milk-drop and heart shapes, feeling of patience and hope."
+  },
+  {
+   "name": "07-hero",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama standing by a sunny window proudly holding her swaddled baby, a tiny playful superhero cape made of the pink muslin fluttering behind her shoulders, warm golden light, sparkles, strong happy smile."
+  }
+ ]
+}
