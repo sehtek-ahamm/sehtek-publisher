@@ -1,0 +1,62 @@
+{
+ "style": "Flat 2D digital illustration in a modern Instagram comic style, clean bold outlines, soft flat colours with gentle shading, rounded friendly shapes, vertical 9:16 portrait composition, cosy warm kitchen. The mother is EXACTLY the woman in the reference image (Sama): same face, messy high bun with claw clip, dusty-pink oversized cardigan, cream t-shirt. Her two kids are BOTH BOYS and always look the same: an older boy about 3 years old with curly dark-brown hair and a green t-shirt, and a toddler boy about 18 months old with short wavy dark hair, chubby cheeks and a light-blue t-shirt with small shorts. No girls. Warm, cheerful, appetizing breakfast mood. Food looks delicious and well cooked. No text, no letters, no logos, no watermark.",
+ "character": "",
+ "frames": [
+  {
+   "name": "01-hero",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Close view of a beautiful plate of round date energy balls coated in white shredded coconut, one ball broken in half showing the dark date filling with crushed walnuts, almonds and pumpkin seeds, a small bowl of spices beside it, Sama smiling behind and her two little boys peeking over the counter with hungry eyes."
+  },
+  {
+   "name": "02-pot",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama at the stove stirring pitted dates with a piece of butter in a pot on low heat with a wooden spoon, the dates softening into a glossy paste, the older boy on a small step stool watching."
+  },
+  {
+   "name": "03-spices",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Close view: Sama's hand sprinkling ground spices from small spoons into the date paste in the pot: anise, fennel, caraway, cumin, cinnamon and cardamom, little bowls of each spice arranged around the pot, warm aroma swirls."
+  },
+  {
+   "name": "04-nuts",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama pouring a bowl of ground walnuts, almonds and pumpkin seeds into the date paste and mixing, the toddler on her hip reaching for the nuts, laughing."
+  },
+  {
+   "name": "05-roll",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama and the older boy rolling the date mixture into small balls with their hands at the kitchen table, a tray of neat balls between them, cosy and fun."
+  },
+  {
+   "name": "06-coat",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Close view: hands rolling a date ball in a bowl of white shredded coconut, coconut flakes flying, a tray of coated balls beside."
+  },
+  {
+   "name": "07-sneak",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Comic moment: the two little boys sneakily grabbing coconut date balls from the tray behind Sama's back while she turns to put a glass jar of balls into the fridge, Sama glancing back with a playful raised eyebrow."
+  },
+  {
+   "name": "08-save",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama holding a glass jar full of coconut date balls with a wink and a warm smile, her two boys beside her each holding a ball, cosy kitchen."
+  }
+ ]
+}

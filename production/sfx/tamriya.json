@@ -1,0 +1,29 @@
+{
+ "effects": [
+  {
+   "name": "pop",
+   "prompt": "cute cartoon pop bubble sound",
+   "seconds": 1
+  },
+  {
+   "name": "sizzle",
+   "prompt": "butter melting and sizzling softly in a pot",
+   "seconds": 3
+  },
+  {
+   "name": "giggle",
+   "prompt": "two little boys giggling mischievously, short, cartoon",
+   "seconds": 2
+  },
+  {
+   "name": "sparkle",
+   "prompt": "soft magical warm sparkle chime",
+   "seconds": 1.5
+  },
+  {
+   "name": "music-bed",
+   "prompt": "warm cosy Middle Eastern background music, soft oud and light percussion, gentle, no vocals",
+   "seconds": 22
+  }
+ ]
+}
