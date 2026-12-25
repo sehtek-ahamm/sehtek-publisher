@@ -1,0 +1,15 @@
+{
+ "style": "Clean, gentle, flat 2D medical infographic illustration in a soft modern style, warm cream background, dusty-pink and rose line art, rounded friendly shapes, vertical 9:16 composition with the drawing in the upper 65% and plain cream space below. Fully modest and non-graphic: only a simple line-art outline of a torso, no skin texture, no body detail, no navel detail, no nudity, no blood, no stitches, no realistic anatomy. No text, no letters, no numbers.",
+ "frames": [
+  {
+   "name": "00-scar",
+   "refs": [],
+   "prompt": "A simple soft line-art outline of a woman's lower torso from waist to upper thighs, drawn as a smooth pink contour only, with a thin short slightly curved horizontal line just above the bikini line glowing softly in rose colour to show where a caesarean scar is, a small gentle sparkle beside it."
+  },
+  {
+   "name": "00-inside",
+   "refs": [],
+   "prompt": "The same simple pink line-art lower torso outline: on the outside a thin short horizontal glowing rose line low above the bikini line, and inside the torso a soft simple pear-shaped uterus outline with a thin dotted VERTICAL line on it in a different colour (soft blue), showing that the outer cut can differ from the inner cut, a small curious question-mark-like swirl shape beside it (no letters)."
+  }
+ ]
+}
