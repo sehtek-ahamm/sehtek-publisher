@@ -1,0 +1,62 @@
+{
+ "style": "Flat 2D digital illustration in a modern Instagram comic style, clean bold outlines, soft flat colours with gentle shading, rounded friendly shapes, vertical 9:16 full-frame scene with soft warm cream, beige and dusty-pink tones. The main character is EXACTLY the woman in the reference image (Sama): same face, same messy high bun with claw clip, same dusty-pink oversized cardigan, cream t-shirt, grey joggers, fluffy slippers (in bathroom scenes she wears a long modest dusty-pink bathrobe tied closed, covering her from neck to ankles), same art style. Keep her design identical. Expressive cartoon acting, tasteful and modest, nothing embarrassing shown. No text, no letters, no logos, no watermark. She has just had a caesarean birth: the incision is NEVER shown, belly always covered. She is always fully dressed in loose comfy clothes (wide soft trousers, cream t-shirt, her pink cardigan); her belly and scar are NEVER shown, only her hand resting over her clothes. Gentle, tender, reassuring mood with a touch of humour.",
+ "character": "",
+ "frames": [
+  {
+   "name": "01-hook",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama sitting at home holding a big magnifying glass over a closed paper folder (a hospital surgery report, no readable text), eyebrows raised in surprise, comic curious face, cosy living room."
+  },
+  {
+   "name": "02-report",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama smiling and placing the paper folder into a small labelled keepsake box together with the baby's hospital bracelet, a knowing nod, warm light."
+  },
+  {
+   "name": "03-numb",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama in loose clothes standing, gently touching her covered lower belly over her t-shirt with two fingertips, puzzled funny expression, tiny cartoon tingling sparkle lines around her fingers."
+  },
+  {
+   "name": "04-nerves",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Whimsical cartoon illustration: tiny glowing golden threads slowly reconnecting like little vines growing, a cute tiny snail crawling beside them to show slowness, Sama peeking in from the side smiling patiently."
+  },
+  {
+   "name": "05-bulge",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama in loose comfy clothes standing side-on in front of a full-length mirror, relaxed shrug and kind smile at her reflection, accepting and calm, bedroom."
+  },
+  {
+   "name": "06-cream",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama sitting on the bed holding a plain tube of cream (no brand), looking at a wall calendar with days crossed off, tapping her chin patiently, waiting."
+  },
+  {
+   "name": "07-wrong",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama with arms crossed shaking her head playfully with a cheeky smile, as if saying 'no, that's wrong', a big red cartoon X shape behind her (no letters)."
+  },
+  {
+   "name": "08-end",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama standing in front of a mirror fully dressed in her pink cardigan, one hand on her heart, eyes softly closed, proud gentle smile, sparkles and warm golden light, her baby's small photo frame on the dresser."
+  }
+ ]
+}

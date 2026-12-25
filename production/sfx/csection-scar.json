@@ -1,0 +1,29 @@
+{
+ "effects": [
+  {
+   "name": "tick",
+   "prompt": "quiz show clock ticking, short, suspense",
+   "seconds": 1.5
+  },
+  {
+   "name": "wrong",
+   "prompt": "cartoon wrong answer buzzer, funny, short",
+   "seconds": 1
+  },
+  {
+   "name": "pop",
+   "prompt": "cute cartoon pop bubble sound",
+   "seconds": 1
+  },
+  {
+   "name": "sparkle",
+   "prompt": "soft magical warm sparkle chime",
+   "seconds": 1.5
+  },
+  {
+   "name": "music-bed",
+   "prompt": "light playful curious background music, plucked strings and soft marimba, quiz show feel, gentle, no vocals",
+   "seconds": 22
+  }
+ ]
+}
