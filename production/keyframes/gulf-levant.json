@@ -1,0 +1,64 @@
+{
+ "style": "Flat 2D digital illustration in a modern Instagram comic style, clean bold outlines, soft flat colours with gentle shading, rounded friendly shapes, vertical 9:16 portrait composition, cosy warm kitchen. The mother is EXACTLY the woman in the reference image (Sama): same face, messy high bun with claw clip, dusty-pink oversized cardigan, cream t-shirt. Noura (second reference image) is Sama's Gulf friend: beige sheila loosely draped, open black abaya with gold embroidery over a cream long dress, gold bangles; she always looks exactly like her reference. Sama always looks exactly like her reference (pink cardigan, no hijab). Warm, cheerful, playful friendly-rivalry mood. Food looks delicious.",
+ "character": "",
+ "frames": [
+  {
+   "name": "01-sama-karawya",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama in a cosy Levantine kitchen proudly holding up a glass bowl of brown caraway pudding (karawya/meghli) topped with shredded coconut, pistachios, almonds and walnuts, big proud smile."
+  },
+  {
+   "name": "02-noura-helba",
+   "refs": [
+    "noura-ref"
+   ],
+   "prompt": "Noura in a cosy Gulf-style majlis kitchen holding a steaming glass cup of hot fenugreek (helba) drink with both hands, confident playful smile, a dallah coffee pot and a small plate of dates beside her."
+  },
+  {
+   "name": "03-faceoff",
+   "refs": [
+    "sama-ref",
+    "noura-ref"
+   ],
+   "prompt": "Comic friendly face-off in a kitchen: Sama on the left holding a plate of coconut-coated date balls, Noura on the right holding a plate of Gulf date mixture (tamriya) sprinkled with sesame, both leaning toward each other with playful competitive eyebrows raised, sparks between them."
+  },
+  {
+   "name": "04-noura-spices",
+   "refs": [
+    "noura-ref"
+   ],
+   "prompt": "Close view: Noura's hands with gold bangles sprinkling crushed fenugreek seeds, sesame seeds and a pinch of black pepper from small bowls into a pan of glossy date mixture with ghee, warm aroma swirls."
+  },
+  {
+   "name": "05-sama-shock",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama with a comically shocked face, eyes wide, mouth open, one hand on her cheek, a little cartoon black pepper shaker floating with a question-mark-like swirl beside her (no letters)."
+  },
+  {
+   "name": "06-noura-wink",
+   "refs": [
+    "noura-ref"
+   ],
+   "prompt": "Noura laughing and winking at the viewer, offering a spoonful of date tamriya toward the camera, playful and warm."
+  },
+  {
+   "name": "07-noura-aseeda",
+   "refs": [
+    "noura-ref"
+   ],
+   "prompt": "Noura presenting a traditional Gulf aseeda: a smooth golden dome of wheat dough on a plate with a well of melted ghee in the centre and dates around it, next to a plate of haneeni (crumbled brown bread mixed with date paste and ghee), proud smile."
+  },
+  {
+   "name": "08-both-dates",
+   "refs": [
+    "sama-ref",
+    "noura-ref"
+   ],
+   "prompt": "Sama and Noura standing side by side laughing together, each holding up a big plump date toward the camera like a toast, a bowl of dates between them, warm golden light, friendship."
+  }
+ ]
+}
