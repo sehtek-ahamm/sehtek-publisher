@@ -1,0 +1,27 @@
+{
+ "style": "Flat 2D digital illustration in a modern Instagram comic style, clean bold outlines, soft flat colours with gentle shading, rounded friendly shapes, vertical 9:16 full-frame scene with soft warm cream, beige and dusty-pink tones. The main character is EXACTLY the woman in the reference image (Sama): same face, same messy high bun with claw clip, same dusty-pink oversized cardigan, cream t-shirt, grey joggers, fluffy slippers (in bathroom scenes she wears a long modest dusty-pink bathrobe tied closed, covering her from neck to ankles), same art style. Keep her design identical. Expressive cartoon acting, tasteful and modest, nothing embarrassing shown. No text, no letters, no logos, no watermark. She has just had a caesarean birth: the incision is NEVER shown, belly always covered. She is always fully dressed in loose comfy clothes (wide soft trousers, cream t-shirt, her pink cardigan); her belly and scar are NEVER shown, only her hand resting over her clothes. Gentle, tender, reassuring mood with a touch of humour.",
+ "character": "",
+ "frames": [
+  {
+   "name": "01-backpain",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama at home in loose comfy clothes standing with one hand pressing her lower back, grimacing a little, while a small cartoon syringe icon floats beside her with a question-mark-like swirl (no letters), and her two little boys play on the rug behind her."
+  },
+  {
+   "name": "02-kneel",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama bending her knees into a squat with a straight back to lift her toddler boy from the floor, holding him close to her chest, correct safe lifting posture, a small green tick shape beside her (no letters), cosy living room."
+  },
+  {
+   "name": "03-exercise",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Sama in comfy loose clothes doing a gentle floor stretch on a yoga mat on all fours (cat-cow stretch), calm smiling face, her baby lying on a play mat beside her watching, soft morning light."
+  }
+ ]
+}
