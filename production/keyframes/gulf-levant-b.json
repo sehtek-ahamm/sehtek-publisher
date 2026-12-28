@@ -1,0 +1,14 @@
+{
+ "style": "Flat 2D digital illustration in a modern Instagram comic style, clean bold outlines, soft flat colours with gentle shading, rounded friendly shapes, vertical 9:16 portrait composition, cosy warm kitchen. The mother is EXACTLY the woman in the reference image (Sama): same face, messy high bun with claw clip, dusty-pink oversized cardigan, cream t-shirt. Noura (second reference image) is Sama's Gulf friend: beige sheila loosely draped, open black abaya with gold embroidery over a cream long dress, gold bangles; she always looks exactly like her reference. Sama always looks exactly like her reference (pink cardigan, no hijab). Warm, cheerful, playful friendly-rivalry mood. Food looks delicious.",
+ "character": "",
+ "frames": [
+  {
+   "name": "09-friends",
+   "refs": [
+    "sama-ref",
+    "noura-ref"
+   ],
+   "prompt": "Sama and Noura sitting side by side at a cosy kitchen table laughing warmly together, Noura's arm around Sama's shoulder, a table full of postpartum dishes between them: a bowl of caraway pudding with nuts, a cup of fenugreek drink, coconut date balls, aseeda and a bowl of dates, warm golden light, best-friends feeling, relaxed and happy."
+  }
+ ]
+}
