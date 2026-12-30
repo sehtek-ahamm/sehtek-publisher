@@ -1,0 +1,23 @@
+{
+ "style": "Flat 2D digital illustration in a modern Instagram comic style, clean bold outlines, soft flat colours with gentle shading, rounded friendly shapes, portrait composition with the character in the UPPER 60% of the frame and calm plain background in the lower part. The mother is EXACTLY the woman in the reference image (Sama): same face, messy high bun with claw clip, dusty-pink oversized cardigan, cream t-shirt. Very modest and tender: when feeding, the baby is under a soft muslin nursing cover, nothing exposed. Warm, peaceful, spiritual mood. No text, no letters, no logos, no watermark. Whenever the baby feeds, the baby and her chest are fully under a soft dusty-pink muslin nursing cover draped over her shoulder; nothing is exposed.",
+ "character": "",
+ "frames": [
+  {
+   "name": "01-switch",
+   "refs": [
+    "sama-ref"
+   ],
+   "prompt": "Comic scene: Sama sitting on the sofa at home, her swaddled baby under a dusty-pink muslin nursing cover, she looks at a wall clock and is hurriedly switching the baby from one side to the other, little motion arrows going back and forth, the baby fussing, Sama confused and tired."
+  },
+  {
+   "name": "02-milk-glasses",
+   "refs": [],
+   "prompt": "Clean gentle flat 2D infographic on warm cream background: three small glass bottles of breast milk in a row from right to left, the first very thin and slightly bluish-white like water, the middle one creamier, the last one rich thick creamy-yellow, a soft curved arrow above them showing the progression, tiny water drop icon over the first and a tiny full-moon happy sleeping baby face icon over the last. No text, no letters, no numbers."
+  },
+  {
+   "name": "03-milkdrunk",
+   "refs": [],
+   "prompt": "Flat 2D illustration in the same soft comic style: a swaddled newborn baby fast asleep in its mother's arms (only her pink cardigan sleeve and hands visible), the baby with tiny arms relaxed and open, a blissful milk-drunk smile, a small milk drop at the corner of its mouth, little floating 'z' shapes, warm cosy light. No text."
+  }
+ ]
+}
